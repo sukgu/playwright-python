@@ -117,6 +117,12 @@ Each agent is described in its respective `.agent.md` file, including its purpos
 
 ---
 
+## Images for Reference
+
+![alt text](image-1.png)
+
+![alt text](image-2.png)
+
 ## Customization & Extensibility
 - Add new feature files in `features/` and corresponding step definitions in `step_defs/`.
 - Add or update page objects in `pages/` for new UI components.
