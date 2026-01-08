@@ -32,7 +32,7 @@ playwright-python/
 
 1. **Clone the repository**
    ```sh
-   git clone <your-repo-url>
+   git clone https://github.com/sukgu/playwright-python.git
    cd playwright-python
    ```
 
